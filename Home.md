@@ -1,1 +1,1 @@
-Kundbeskrivning: 
+Kundbeskrivning: Min kund är en skola vid namn Tranan skolan, där föräldrar, elever och lärare vill ha en hemsida som är enkel att läsa, kolla frånvaro, kolla läxor, kontaktuppgifter, sjukanmälan på ett så enkelt sett som möjligt. 
